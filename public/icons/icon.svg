@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="42" fill="#0f1117" />
+  <circle cx="96" cy="82" r="40" fill="#e2553d" opacity="0.9" />
+  <text
+    x="96"
+    y="126"
+    text-anchor="middle"
+    font-family="Hiragino Sans, Noto Sans JP, sans-serif"
+    font-size="76"
+    font-weight="700"
+    fill="#f2eee6"
+  >和</text>
+</svg>
